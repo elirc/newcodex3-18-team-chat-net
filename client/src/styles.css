@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #162033;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.chat-shell {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #172033;
+  color: #f8fafc;
+  padding: 24px;
+}
+
+.sidebar h1,
+.conversation h2 {
+  margin: 0;
+}
+
+.channel {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  padding: 10px 12px;
+  text-align: left;
+  width: 100%;
+}
+
+.channel.active {
+  background: #24324c;
+}
+
+.presence {
+  border-top: 1px solid #334155;
+  margin-top: 28px;
+  padding-top: 18px;
+}
+
+.dot {
+  background: #34d399;
+  border-radius: 50%;
+  display: inline-block;
+  height: 10px;
+  margin-right: 8px;
+  width: 10px;
+}
+
+.conversation {
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  min-width: 0;
+}
+
+header,
+footer {
+  align-items: center;
+  background: #ffffff;
+  border-bottom: 1px solid #dbe3ef;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 20px 24px;
+}
+
+header p {
+  color: #62708a;
+  margin: 4px 0 0;
+}
+
+header button,
+footer button {
+  background: #2563eb;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 10px 14px;
+}
+
+.message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: auto;
+  padding: 24px;
+}
+
+article {
+  background: #ffffff;
+  border: 1px solid #dbe3ef;
+  padding: 14px;
+}
+
+article.pending {
+  opacity: 0.65;
+}
+
+article p {
+  margin: 6px 0;
+}
+
+article span,
+.typing {
+  color: #64748b;
+  font-size: 0.88rem;
+}
+
+.typing {
+  margin: 0 24px 12px;
+}
+
+footer {
+  border-bottom: 0;
+  border-top: 1px solid #dbe3ef;
+}
+
+footer input {
+  border: 1px solid #cbd5e1;
+  flex: 1;
+  padding: 12px;
+}
+
+@media (max-width: 760px) {
+  .chat-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    min-height: auto;
+  }
+}
